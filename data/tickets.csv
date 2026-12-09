@@ -1,0 +1,5 @@
+text,label,auteur
+"Impossible de me connecter au Wi-Fi du 2e étage depuis ce matin, les autres postes ont le même souci.",reseau,exemple
+"Mon mot de passe a expiré et je n'arrive plus à me connecter à ma session Windows.",acces,exemple
+"L'écran de mon poste reste noir au démarrage, le voyant de l'unité centrale clignote orange.",materiel,exemple
+"Excel plante dès que j'ouvre le fichier de reporting mensuel, message d'erreur sur une macro.",logiciel,exemple
