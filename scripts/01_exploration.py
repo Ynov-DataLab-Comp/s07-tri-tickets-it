@@ -21,10 +21,10 @@ pd.set_option("display.width", 200); pd.set_option("display.max_columns", 30); p
 # Comprendre les données avant d'entraîner : répartition des classes, longueur des textes, exemples.
 
 # Config du groupe : lue dans projet.env (passée par job.ps1 / local.ps1)
-HF_ORG = os.environ.get("HF_ORG", "datalab-comp-ynov")   # défini dans projet.env
+HF_ORG = os.environ.get("HF_ORG", "ynov")   # défini dans projet.env
 GROUPE = os.environ.get("GROUPE", "groupeA")       # défini dans projet.env
-MODEL_ID = f"{HF_ORG}/s07-tri-tickets-it-{GROUPE}"
-DATASET_ID = f"{HF_ORG}/s07-tri-tickets-it-dataset-{GROUPE}"
+MODEL_ID = f"{HF_ORG}/datalab-s07-tri-tickets-it-{GROUPE}"
+DATASET_ID = f"{HF_ORG}/datalab-s07-tri-tickets-it-dataset-{GROUPE}"
 CHECKPOINT = "almanach/camembert-base"
 MAXLEN = 128
 

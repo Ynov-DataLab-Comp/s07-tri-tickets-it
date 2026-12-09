@@ -11,8 +11,8 @@ Classer un ticket (réseau, accès, matériel, logiciel) pour aider un service I
 ## Liens du projet (à compléter)
 | | Lien |
 |---|---|
-| Modèle | https://huggingface.co/datalab-comp-ynov/s07-tri-tickets-it-groupeA |
-| Dataset | https://huggingface.co/datasets/datalab-comp-ynov/s07-tri-tickets-it-dataset-groupeA |
+| Modèle | https://huggingface.co/ynov/datalab-s07-tri-tickets-it-groupeA |
+| Dataset | https://huggingface.co/datasets/ynov/datalab-s07-tri-tickets-it-dataset-groupeA |
 
 La démo Space est optionnelle pour ce sujet.
 
@@ -20,7 +20,7 @@ La démo Space est optionnelle pour ce sujet.
 1. Sur GitHub : **Use this template** > owner `Ynov-DataLab-Comp` > nom `s07-tri-tickets-it-<groupe>`
 2. Cloner le repo, l'ouvrir dans VS Code, puis dans le terminal : `powershell -ExecutionPolicy Bypass -File .\setup.ps1`
    (installe `uv` et la CLI Hugging Face, puis connexion HF avec un token en écriture)
-3. Remplir `projet.env` : `HF_ORG`, `GROUPE`, et `NAMESPACE` (le compte HF dont les crédits paient les GPU)
+3. Remplir `projet.env` : `GROUPE` et `RESOURCE_GROUP_ID` (ID du resource group du labo dans l'orga HF Ynov, donné par le directeur de labo)
 4. Lancer les scripts depuis VS Code : `Ctrl+Shift+P` > **Tasks: Run Task** > tâche `HF Job` (GPU Hugging Face) ou `Local`
 5. Dupliquer le "Modèle de projet" dans Notion et y coller le lien de ce repo
 
